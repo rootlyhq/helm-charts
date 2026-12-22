@@ -48,7 +48,7 @@ helm install catalog-sync oci://ghcr.io/rootlyhq/helm-charts/rootly-catalog-sync
 
 # Edge Connector
 helm install rootly-edge-connector oci://ghcr.io/rootlyhq/helm-charts/rootly-edge-connector \
-  --version 0.1.0 \
+  --version 0.1.1 \
   --set rootly.apiKey=rec_your_api_key \
   --set-file actionsYaml=actions.yml
 
