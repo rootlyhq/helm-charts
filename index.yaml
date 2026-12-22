@@ -28,6 +28,30 @@ entries:
     version: 0.1.0
   rootly-edge-connector:
   - apiVersion: v2
+    appVersion: 0.0.7
+    created: "2026-12-22T02:26:45.782070353Z"
+    description: Rootly Edge Connector - Execute custom actions in response to Rootly
+      alerts and incidents
+    digest: 9a9d2fc5a39f6a2fd689ac92b5f38125d31228c24bc45849aabdf7df628729df
+    home: https://rootly.com
+    icon: https://avatars.githubusercontent.com/u/64895812
+    keywords:
+    - rootly
+    - incident-management
+    - edge-connector
+    - automation
+    maintainers:
+    - email: support@rootly.com
+      name: Rootly
+      url: https://rootly.com
+    name: rootly-edge-connector
+    sources:
+    - https://github.com/rootlyhq/rootly-edge-connector
+    type: application
+    urls:
+    - https://github.com/rootlyhq/helm-charts/releases/download/rootly-edge-connector-0.1.1/rootly-edge-connector-0.1.1.tgz
+    version: 0.1.1
+  - apiVersion: v2
     appVersion: 0.0.3
     created: "2026-07-11T12:34:23.988190961Z"
     description: Rootly Edge Connector - Execute custom actions in response to Rootly
@@ -306,4 +330,4 @@ entries:
     urls:
     - https://github.com/rootlyhq/helm-charts/releases/download/rootly-private-agent-0.1.0/rootly-private-agent-0.1.0.tgz
     version: 0.1.0
-generated: "2026-10-21T08:35:32.191496162Z"
+generated: "2026-12-22T02:26:45.7820888Z"
