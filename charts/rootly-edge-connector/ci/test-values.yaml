@@ -1,0 +1,11 @@
+rootly:
+  apiKey: "rec_test_ci_placeholder"
+  # Unreachable on purpose, so CI does not call the Rootly API
+  apiUrl: "http://127.0.0.1:9"
+
+actionsYaml: |
+  on:
+    alert.created:
+      http:
+        url: "http://127.0.0.1:9/webhook"
+        method: POST
