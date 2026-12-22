@@ -3,7 +3,7 @@ name: rootly-edge-connector
 description: Rootly Edge Connector - Execute custom actions in response to Rootly alerts and incidents
 type: application
 version: 0.1.1
-appVersion: "0.0.6"
+appVersion: "0.0.7"
 home: https://rootly.com
 icon: https://avatars.githubusercontent.com/u/64895812
 sources:
